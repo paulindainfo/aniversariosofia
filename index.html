@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-width=1.0">
+    <title>Feliz Aniversário Sofia!</title>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@600&family=Quicksand:wght@500;700&display=swap" rel="stylesheet">
+    
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.6.0/dist/confetti.browser.min.js"></script>
+
+    <style>
+        :root {
+            /* Cores baseadas no Ordem Paranormal (Vermelho Sangue e Escuridão) */
+            --cor-ordem: #e60000; 
+            --fundo-dark: #121212;
+            --glow: rgba(230, 0, 0, 0.6);
+        }
+
+        body {
+            background-color: var(--fundo-dark);
+            color: var(--cor-ordem);
+            font-family: 'Quicksand', sans-serif;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            overflow-x: hidden;
+        }
+
+        /* FELIZ ANIVERSÁRIO BEM GRANDÃO E FOFO, MAS COM GLOW DE SANGUE */
+        h1 {
+            font-family: 'Fredoka', sans-serif;
+            font-size: 5.5rem;
+            text-align: center;
+            margin-top: 5vh;
+            margin-bottom: 5px;
+            text-shadow: 0 0 15px var(--glow), 0 0 30px var(--glow);
+            animation: float 3s ease-in-out infinite;
+            padding: 0 20px;
+            letter-spacing: 2px;
+        }
+
+        .subtitulo {
+            font-size: 1.2rem;
+            margin-bottom: 40px;
+            color: #ff6666;
+            text-shadow: 0 0 5px var(--glow);
+        }
+
+        /* Container das Imagens */
+        .galeria {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            justify-content: center;
+            padding: 20px;
+            max-width: 1000px;
+        }
+
+        /* Moldura das imagens (Fofa + Paranormal) */
+        .imagem-box {
+            width: 250px;
+            height: 250px;
+            background-color: #1a1a1a;
+            border: 4px dashed var(--cor-ordem);
+            border-radius: 35px; /* Bordas bem arredondadas (fofo) */
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: 0 0 20px rgba(230, 0, 0, 0.2);
+            transition: transform 0.3s, box-shadow 0.3s;
+            position: relative;
+        }
+
+        .imagem-box:hover {
+            transform: scale(1.05) rotate(3deg);
+            box-shadow: 0 0 30px rgba(230, 0, 0, 0.6);
+        }
+
+        .imagem-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            position: relative;
+            z-index: 2;
+        }
+
+        /* Texto que aparece caso a imagem ainda não tenha sido colocada */
+        .placeholder-text {
+            position: absolute;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #ff9999;
+            padding: 20px;
+            z-index: 1;
+        }
+
+        /* Textinho debaixo */
+        .mensagem-container {
+            max-width: 650px;
+            text-align: center;
+            margin: 50px 20px 80px 20px;
+            padding: 30px;
+            background: rgba(230, 0, 0, 0.05);
+            border: 3px solid var(--cor-ordem);
+            border-radius: 25px;
+            box-shadow: inset 0 0 20px rgba(230, 0, 0, 0.1);
+        }
+
+        .mensagem-container p {
+            font-size: 1.3rem;
+            line-height: 1.6;
+            margin-bottom: 15px;
+        }
+
+        .decoracao {
+            font-size: 2rem;
+            margin: 10px;
+            display: inline-block;
+            animation: pulse 2s infinite;
+        }
+
+        /* Animações */
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        @keyframes pulse {
+            0%, 100% { transform: scale(1); }
+            50% { transform: scale(1.15); }
+        }
+
+        /* Responsividade para celular */
+        @media (max-width: 768px) {
+            h1 { font-size: 3rem; }
+            .imagem-box { width: 200px; height: 200px; }
+        }
+    </style>
+</head>
+<body>
+
+    <h1>FELIZ ANIVERSÁRIO SOFIA!</h1>
+    <div class="subtitulo">🦇 Que a Memória não apague o quão especial é o seu dia 🖤</div>
+
+    <div class="galeria">
+        <div class="imagem-box">
+            <span class="placeholder-text">Coloque sua<br>imagem aqui 1<br>(src="")</span>
+            <img src="5b3fcca4-df58-4581-9d8c-956aed81b6f1.jfif" alt="" onerror="this.style.display='none'">
+        </div>
+        
+        <div class="imagem-box">
+            <span class="placeholder-text">Coloque sua<br>imagem aqui 2<br>(src="")</span>
+            <img src="8c7141eb-89a8-4150-a139-a725c3e79530.jfif" alt="" onerror="this.style.display='none'">
+        </div>
+
+        <div class="imagem-box">
+            <span class="placeholder-text">Coloque sua<br>imagem aqui 3<br>(src="")</span>
+            <img src="462b92f7-b1e8-4016-945a-f6a5ff6060b3.jfif" alt="" onerror="this.style.display='none'">
+        </div>
+    </div>
+
+    <div class="mensagem-container">
+        <span class="decoracao">👁️</span><span class="decoracao">🩸</span><span class="decoracao">✨</span>
+        <p>
+            Hoje é o seu dia especial! Você rolou um <strong>20 Natural</strong> no teste de viver mais um ano incrível. Que você tenha muitos Pontos de Vida, não perca nada da sua Sanidade e continue sendo essa pessoa maravilhosa que ilumina (ou assombra, mas de um jeito bem fofinho!) as nossas vidas.
+        </p>
+        <p>
+            Aproveite muito o seu dia, coma bastante bolo e celebre bastante. Afinal, até as criaturas do Outro Lado dariam uma trégua para comemorar com você hoje. Parabéns! ❤️
+        </p>
+    </div>
+
+    <script>
+        // Efeito de Confetti disparando quando a página abre
+        // Customizado com as cores do Sangue e do Conhecimento
+        window.onload = function() {
+            var duration = 3 * 1000; // 3 segundos de confetes
+            var animationEnd = Date.now() + duration;
+            var defaults = { startVelocity: 30, spread: 360, ticks: 60, zIndex: 0 };
+
+            function randomInRange(min, max) {
+                return Math.random() * (max - min) + min;
+            }
+
+            var interval = setInterval(function() {
+                var timeLeft = animationEnd - Date.now();
+
+                if (timeLeft <= 0) {
+                    return clearInterval(interval);
+                }
+
+                var particleCount = 50 * (timeLeft / duration);
+                
+                // Dispara dos dois lados da tela nas cores Vermelho e Preto
+                confetti(Object.assign({}, defaults, { 
+                    particleCount,
+                    origin: { x: randomInRange(0.1, 0.3), y: Math.random() - 0.2 },
+                    colors: ['#ff0000', '#8b0000', '#121212', '#ff6666']
+                }));
+                confetti(Object.assign({}, defaults, { 
+                    particleCount,
+                    origin: { x: randomInRange(0.7, 0.9), y: Math.random() - 0.2 },
+                    colors: ['#ff0000', '#8b0000', '#121212', '#ff6666']
+                }));
+            }, 250);
+        };
+    </script>
+</body>
+</html>
